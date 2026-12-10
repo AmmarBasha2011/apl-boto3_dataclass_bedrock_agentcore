@@ -1,20 +1,20 @@
 {
-  "name": "boto3_dataclass_bedrock_agentcore",
-  "package": "boto3_dataclass_bedrock_agentcore",
-  "version": "1.0.0",
-  "title": "مكتبة boto3_dataclass_bedrock_agentcore للغة APL",
-  "description": "مكتبة boto3_dataclass_bedrock_agentcore للغة APL. كلمات عربية للغة APL تلف حزمة boto3_dataclass_bedrock_agentcore.",
-  "entry": "boto3_dataclass_bedrock_agentcore_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boto3_dataclass_bedrock_agentcore"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boto3_dataclass_bedrock_agentcore"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_bedrock_agentcore"
+ "name": "boto3_dataclass_bedrock_agentcore",
+ "package": "boto3_dataclass_bedrock_agentcore",
+ "version": "1.0.0",
+ "title": "مكتبة boto3_dataclass_bedrock_agentcore للغة APL",
+ "description": "موديلات dataclass لخدمة bedrock_agentcore في boto3 بأسماء عربية: مخرجات إنشاء الأحداث وبيانات استجابتها.",
+ "entry": "boto3_dataclass_bedrock_agentcore_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boto3_dataclass_bedrock_agentcore"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boto3_dataclass_bedrock_agentcore"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_bedrock_agentcore"
 }
